@@ -1,0 +1,10 @@
+com/courseman/servlet/StudentServlet.class
+com/courseman/servlet/AuthServlet.class
+com/courseman/model/User.class
+com/courseman/util/TestDB.class
+com/courseman/servlet/TeacherServlet.class
+com/courseman/servlet/AdminServlet.class
+com/courseman/dao/UserDAO.class
+com/courseman/model/Course.class
+com/courseman/dao/CourseDAO.class
+com/courseman/util/DBConnection.class

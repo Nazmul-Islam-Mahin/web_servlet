@@ -1,0 +1,10 @@
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/util/TestDB.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/model/Course.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/servlet/StudentServlet.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/servlet/AuthServlet.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/util/DBConnection.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/dao/CourseDAO.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/servlet/AdminServlet.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/servlet/TeacherServlet.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/model/User.java
+/home/mahin/Desktop/web_project/src/main/java/com/courseman/dao/UserDAO.java

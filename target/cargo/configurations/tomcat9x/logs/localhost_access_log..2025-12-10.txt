@@ -1,0 +1,11 @@
+127.0.0.1 - - [10/Dec/2025:14:47:18 +0600] "GET /cargocpc/index.html HTTP/1.1" 200 124
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:14:47:40 +0600] "GET /course-management-system/dashboard_student.jsp?message=Enrolled%20Successfully HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:14:47:40 +0600] "GET /course-management-system/index.jsp HTTP/1.1" 200 4043
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:14:47:40 +0600] "GET /course-management-system/css/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:14:48:07 +0600] "POST /course-management-system/auth HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:14:48:07 +0600] "GET /course-management-system/dashboard_student.jsp HTTP/1.1" 200 12215
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:15:20:08 +0600] "GET /course-management-system/logout HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:15:20:08 +0600] "GET /course-management-system/index.jsp?message=Logged%20out%20successfully HTTP/1.1" 200 4268
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:15:20:19 +0600] "POST /course-management-system/auth HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:15:20:19 +0600] "GET /course-management-system/dashboard_teacher.jsp HTTP/1.1" 200 4698
+0:0:0:0:0:0:0:1 - - [10/Dec/2025:15:20:30 +0600] "GET /course-management-system/teacher?action=viewStudents&courseId=1 HTTP/1.1" 200 4523
